@@ -6,7 +6,7 @@
 
 ## Prompt
 
-The third prompt from the [build guide](../build-prompts.md#3-archive-and-restore), used exactly as written, including its closing question about checking a restore. It was passed to the Design Proposal skill with `/ca-design-proposal`. The comparison baseline was this build's milestone 2 implementation.
+To try the [third prompt from the build guide](../build-prompts.md#3-archive-and-restore) in Claude Code, use `/design-proposal`. The comparison baseline was this build's milestone 2 implementation.
 
 ```text
 There are articles I’d like to put aside for a while. I’m thinking of adding
@@ -22,7 +22,7 @@ be able to click the same title to open the original link, see my note, and
 carry on with the article still marked “Reading”. This functionality should
 work even if the app is restarted between archiving and restoring.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 
 I’d also like to know how I can check that everything comes back when I
 restore one.
