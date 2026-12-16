@@ -18,7 +18,7 @@ I’d like to use Flask to serve the page and a JSON API. Plain HTML, CSS, and
 JavaScript are fine for the page, and I’d like to keep my library in a local
 SQLite database.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```
 
 ## 2. Organize the library
@@ -40,7 +40,7 @@ want that list for my whole library, and sometimes just for one collection. If
 I finish an article and mark it “Read” in one collection, it should drop off
 the “Reading” list in the other one too.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```
 
 ## 3. Archive and restore
@@ -59,7 +59,7 @@ be able to click the same title to open the original link, see my note, and
 carry on with the article still marked “Reading”. This functionality should
 work even if the app is restarted between archiving and restoring.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 
 I’d also like to know how I can check that everything comes back when I
 restore one.

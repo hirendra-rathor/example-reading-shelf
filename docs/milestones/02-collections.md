@@ -19,7 +19,7 @@ want that list for my whole library, and sometimes just for one collection. If
 I finish an article and mark it “Read” in one collection, it should drop off
 the “Reading” list in the other one too.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```
 
 ## Recorded proposal

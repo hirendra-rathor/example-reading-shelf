@@ -16,7 +16,7 @@ be able to click the same title to open the original link, see my note, and
 carry on with the article still marked “Reading”. This functionality should
 work even if the app is restarted between archiving and restoring.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 
 I’d also like to know how I can check that everything comes back when I
 restore one.
