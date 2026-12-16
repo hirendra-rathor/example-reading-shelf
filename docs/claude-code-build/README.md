@@ -34,7 +34,7 @@ Only details that could be checked during the build are listed.
 | Coding assistant | Claude Code, desktop app (Code tab) | Session environment |
 | Model | `claude-opus-5-5` | Session environment |
 | Claude Code CLI | 2.1.312 | `claude --version` on the build machine; the desktop app's bundled copy was not checked separately |
-| Design Proposal skill | `ca-design-proposal`; install marker `ca-design-proposal:v1`; `SKILL.md` SHA-256 `53aa66d233dd8cd4b0ecbcbbe846580db2cbfa0eed1d80da915dfefef9c240b2` | Installed skill files |
+| Design Proposal skill | `SKILL.md` SHA-256 `53aa66d233dd8cd4b0ecbcbbe846580db2cbfa0eed1d80da915dfefef9c240b2` | Installed skill files |
 | Python, Flask, pytest | 3.12.13, 3.1.3, 9.2.0 | `uv run --locked` against the committed `uv.lock` |
 | uv | 0.11.16 | `uv --version` |
 | Diagram rendering | rsvg-convert 2.62.2 | `rsvg-convert --version` |

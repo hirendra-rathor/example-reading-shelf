@@ -6,7 +6,7 @@
 
 ## Prompt
 
-The first prompt from the [build guide](../build-prompts.md#1-capture-and-track-reading), used exactly as written. It was passed to the Design Proposal skill with `/ca-design-proposal`.
+To try the [first prompt from the build guide](../build-prompts.md#1-capture-and-track-reading) in Claude Code, use `/design-proposal`.
 
 ```text
 I would like to develop a full-stack application called Reading Shelf. When I
@@ -24,12 +24,12 @@ I’d like to use Flask to serve the page and a JSON API. Plain HTML, CSS, and
 JavaScript are fine for the page, and I’d like to keep my library in a local
 SQLite database.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
 ## Design proposal (recorded)
 
-The session loaded the installed Design Proposal skill (`ca-design-proposal`), read its reference guides, and investigated the starter checkpoint read-only before writing this response. The two figures are explanatory proposal diagrams drawn for the response, not screenshots of the application. Their editable sources are [overview.svg](assets/milestone-1/diagrams/overview.svg) and [collaboration.svg](assets/milestone-1/diagrams/collaboration.svg).
+The session loaded the installed Design Proposal skill, read its reference guides, and investigated the starter checkpoint read-only before writing this response. The two figures are explanatory proposal diagrams drawn for the response, not screenshots of the application. Their editable sources are [overview.svg](assets/milestone-1/diagrams/overview.svg) and [collaboration.svg](assets/milestone-1/diagrams/collaboration.svg).
 
 > A reader who finds articles they can't read right away needs one place to save each link with a title, remember why they saved it, and track how far they've got — and to find that note and status unchanged after the app restarts.
 >
